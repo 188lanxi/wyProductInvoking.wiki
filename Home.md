@@ -11,7 +11,7 @@
 | channelId | 10001                            |
 | appSecret | 9035510808840034                 |
 
-生产环境地址：
+生产环境地址：http://120.132.14.59:8181/wyproduct/api/
 ### 传参说明
 1. 接口只接受post请求。
 2. 参数除appKey、channelId、sign以外都要经过加密才可发起请求，加密方法如下。

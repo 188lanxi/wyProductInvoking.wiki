@@ -1,5 +1,7 @@
 ### 接口说明：
-查询所有商品的goodsId和对应的skuId,接口地址：queryAllGoodsIdAndSkuId
+查询所有商品的goodsId和对应的skuId
+
+接口地址：queryAllGoodsIdAndSkuId
 
 ### 请求参数：
 | 参数名称  | 参数类型 | 是否必须 | 描述                | 备注 |

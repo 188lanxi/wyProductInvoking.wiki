@@ -2,7 +2,7 @@
 ## 对接前请详细阅读以下信息
 
 ### 接口地址
-测试环境：http://111.1.56.130:9400/wyproduct/api/
+测试环境：https://lanxi.188lanxi.com/wyproduct/test/api/
 
 测试环境参数如下：
 

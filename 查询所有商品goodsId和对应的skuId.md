@@ -8,7 +8,7 @@
 | --------- | -------- | -------- | ------------------- | ---- |
 | appKey    | String   | Y        | 蓝喜分发的appKey    |      |
 | channelId | String   | Y        | 蓝喜分发的channelId |      |
-| page | Integer   | Y        | 页码 |      |
+| page      | Integer  | N        | 页码,不传默认为1，一页30条数据|      |
 | sign      | String   | Y        | 签名                |      |
 
 ### 正常响应示例
@@ -36,8 +36,11 @@
 
   "recCode": 200,                     --返回状态码 
 
-  "recMsg": "成功"                     --信息描述
+  "recMsg": "成功"，                   --信息描述
+  
+  "pageCount": 125,                   --共几页数据
 
+  "total": 3756,                   --共几条数据
 }
 
 ### 异常响应示例：
@@ -55,6 +58,8 @@
 | goodsInfos | String | 商品编号信息 | JSON格式 goodsInfo的一个列表  goodsInfo定义如下 |
 | recCode    | int    | 状态码       |                                                 |
 | recMsg     | String | 响应信息     |                                                 |
+| pageCount  | Integer| 页数         |                                                 |
+| total      | Integer| 条数     |                                                 |
 
 ### goodsInfo
 | 名称          | 类型   | 描述          | 备注                  |

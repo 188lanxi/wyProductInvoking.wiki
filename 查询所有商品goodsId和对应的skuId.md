@@ -8,6 +8,7 @@
 | --------- | -------- | -------- | ------------------- | ---- |
 | appKey    | String   | Y        | 蓝喜分发的appKey    |      |
 | channelId | String   | Y        | 蓝喜分发的channelId |      |
+| page | Integer   | Y        | 页码 |      |
 | sign      | String   | Y        | 签名                |      |
 
 ### 正常响应示例

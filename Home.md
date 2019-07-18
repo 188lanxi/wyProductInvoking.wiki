@@ -22,7 +22,7 @@
 输入参数值（除sign外）参照字母排序拼接，拼接成key=value的字符串形式最后对上述值取md5 32位加密
 
 ### 加密方法使用版本
-
+| --------- | -------------------------------- | -------------------------------------------------- |
 import javax.crypto.Cipher;
 import java.io.ByteArrayOutputStream;
 import java.security.*;
